@@ -22,7 +22,7 @@ spring:
       config:
         group: DEFAULT_GROUP
         file-extension: yaml
-        server-addr: 43.143.134.158:8848
+        server-addr: 192.168.100.132:8848
         prefix: ${spring.application.name}
         namespace: bbe54516-dc51-49ca-bf17-6d11d14ea608
       #配置子系统在Nacos上的注册信息
@@ -30,18 +30,18 @@ spring:
         namespace: bbe54516-dc51-49ca-bf17-6d11d14ea608
         username: nacos
         password: nacos
-        server-addr: 43.143.134.158:8848
+        server-addr: 192.168.100.132:8848
         heart-beat-interval: 1000
         heart-beat-timeout: 1000
         group: DEFAULT_GROUP
   data:
     mongodb:
-      host: 82.156.200.100
+      host: 192.168.100.132
       port: 27017
       database: emos
       authentication-database: admin
       username: admin
-      password: abc123456
+      password: 123456
       option:
         min-connection-per-host: 0
         max-connection-per-host: 100
@@ -52,7 +52,7 @@ spring:
       max-request-size: 20MB
 
 rabbitmq:
-  host: 43.143.134.158
+  host: 192.168.100.132
   port: 5672
   username: guest
   password: guest

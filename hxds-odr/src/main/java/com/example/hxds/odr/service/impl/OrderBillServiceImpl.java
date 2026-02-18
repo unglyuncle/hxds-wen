@@ -8,6 +8,7 @@ import com.example.hxds.odr.db.dao.OrderDao;
 import com.example.hxds.odr.db.dao.OrderProfitsharingDao;
 import com.example.hxds.odr.db.pojo.OrderProfitsharingEntity;
 import com.example.hxds.odr.service.OrderBillService;
+import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import javax.annotation.Resource;
@@ -19,6 +20,7 @@ import java.util.Map;
  * @author zhanglumin
  * @since 2023/8/24 7:42 PM
  */
+@Service
 public class OrderBillServiceImpl implements OrderBillService {
 
     @Resource

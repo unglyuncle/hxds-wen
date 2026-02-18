@@ -5,6 +5,7 @@ import com.example.hxds.bff.customer.controller.form.ReceiveBillMessageForm;
 import com.example.hxds.bff.customer.feign.SnmServiceApi;
 import com.example.hxds.bff.customer.service.MessageService;
 import com.example.hxds.common.util.R;
+import org.springframework.stereotype.Service;
 
 import javax.annotation.Resource;
 
@@ -14,6 +15,7 @@ import javax.annotation.Resource;
  * @author: noah2021
  * @date: 2023-09-02 00:03
  **/
+@Service
 public class MessageServiceImpl implements MessageService {
 
     @Resource

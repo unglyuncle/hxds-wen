@@ -22,7 +22,7 @@ spring:
       config:
         group: DEFAULT_GROUP
         file-extension: yaml
-        server-addr: 43.143.134.158:8848
+        server-addr: 192.168.100.132:8848
         prefix: ${spring.application.name}
         namespace: bbe54516-dc51-49ca-bf17-6d11d14ea608
       #配置子系统在Nacos上的注册信息
@@ -30,7 +30,7 @@ spring:
         namespace: bbe54516-dc51-49ca-bf17-6d11d14ea608
         username: nacos
         password: nacos
-        server-addr: 43.143.134.158:8848
+        server-addr: 192.168.100.132:8848
         heart-beat-interval: 1000
         heart-beat-timeout: 1000
         group: DEFAULT_GROUP
@@ -38,9 +38,9 @@ spring:
     type: com.alibaba.druid.pool.DruidDataSource
     druid:
       driver-class-name: com.mysql.cj.jdbc.Driver
-      url: jdbc:mysql://82.156.200.100:3307/hxds?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&nullCatalogMeansCurrent=true
+      url: jdbc:mysql://192.168.100.132:3307/hxds?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&nullCatalogMeansCurrent=true
       username: root
-      password: abc123456
+      password: 123456
       initial-size: 4
       max-active: 8
       min-idle: 8
@@ -50,9 +50,9 @@ spring:
       test-on-return: false
   redis:
     database: 5
-    host: 82.156.200.100
+    host: 192.168.100.132
     port: 6379
-    password: abc123456
+    password: 123456
     jedis:
       pool:
         max-active: 1000

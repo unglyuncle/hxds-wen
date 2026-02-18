@@ -2,6 +2,7 @@ package com.example.hxds.bff.driver.controller;
 
 import cn.dev33.satoken.annotation.SaCheckLogin;
 import cn.dev33.satoken.stp.StpUtil;
+import cn.hutool.core.bean.BeanUtil;
 import com.example.hxds.bff.driver.controller.form.*;
 import com.example.hxds.bff.driver.service.OrderService;
 import com.example.hxds.common.util.PageUtils;
@@ -16,6 +17,7 @@ import org.springframework.web.bind.annotation.RestController;
 import javax.annotation.Resource;
 import javax.validation.Valid;
 import java.util.HashMap;
+import java.util.Map;
 
 /**
  * @program: hxds
@@ -147,11 +149,11 @@ public class OrderController {
         return R.ok().put("result", pageUtils);
     }
 
-    @PostMapping("/searchOrderById")
-    @Operation(summary = "根据ID查询订单信息")
-    public R searchOrderById(@RequestBody @Valid SearchOrderByIdForm form) {
-        Map param = BeanUtil.beanToMap(form);
-        HashMap map = orderService.searchOrderById(param);
-        return R.ok().put("result", map);
-    }
+//    @PostMapping("/searchOrderById")
+//    @Operation(summary = "根据ID查询订单信息")
+//    public R searchOrderById(@RequestBody @Valid SearchOrderByIdForm form) {
+//        Map param = BeanUtil.beanToMap(form);
+//        HashMap map = orderService.searchOrderById(param);
+//        return R.ok().put("result", map);
+//    }
 }
