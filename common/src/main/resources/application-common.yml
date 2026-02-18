@@ -4,7 +4,7 @@ spring:
 tencent:
   cloud:
     appId: 1309124223
-    secretId: AKIDbz4BHJuTu9EA1kNzYabcaWPQLEgAUdZK
+#    secretId: AKIDbz4BHJuTu9EA1kNzYabcaWPQLEgAUdZK
     secretKey: d094j9wVNGZIvAIDwQhnhMm7GIVYQ5Gs
     region-public: ap-beijing
     bucket-public: hxds-public-1309124223
